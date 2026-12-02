@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Gabia Ondam';
+    src: url("subset-GabiaOndam-Regular.woff2") format('woff2'),
+        url("subset-GabiaOndam-Regular.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

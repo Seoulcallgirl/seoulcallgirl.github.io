@@ -1,0 +1,27 @@
+
+@font-face {
+    font-family: 'GmarketSans';
+    src: url("subset-GmarketSansLight.woff2") format('woff2'),
+        url("subset-GmarketSansLight.woff") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'GmarketSans';
+    src: url("subset-GmarketSansMedium.woff2") format('woff2'),
+        url("subset-GmarketSansMedium.woff") format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'GmarketSans';
+    src: url("subset-GmarketSansBold.woff2") format('woff2'),
+        url("subset-GmarketSansBold.woff") format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

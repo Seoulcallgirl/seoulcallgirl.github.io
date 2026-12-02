@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Wandohope';
+    src: url("subset-WandohopeB.woff2") format('woff2'),
+        url("subset-WandohopeB.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Wandohope';
+    src: url("subset-WandohopeR.woff2") format('woff2'),
+        url("subset-WandohopeR.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

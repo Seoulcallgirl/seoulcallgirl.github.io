@@ -1,0 +1,32 @@
+
+   @font-face {
+    font-family: 'NanumBarunGothic';
+    font-weight: 200;
+    src: local("나눔바른고딕 UltraLight"),
+         url("subset-NanumBarunGothicUltraLight.woff2") format('woff2'),
+         url("subset-NanumBarunGothicUltraLight.woff") format('woff');
+   }
+   
+   @font-face {
+    font-family: 'NanumBarunGothic';
+    font-weight: 300;
+    src: local("나눔바른고딕 Light"),
+         url("subset-NanumBarunGothicLight.woff2") format('woff2'),
+         url("subset-NanumBarunGothicLight.woff") format('woff');
+   }
+   
+   @font-face {
+    font-family: 'NanumBarunGothic';
+    font-weight: 400;
+    src: local("나눔바른고딕"),
+         url("subset-NanumBarunGothic.woff2") format('woff2'),
+         url("subset-NanumBarunGothic.woff") format('woff');
+   }
+  
+   @font-face {
+    font-family: 'NanumBarunGothic';
+    font-weight: 700;
+    src: local("나눔바른고딕 Bold"),
+         url("subset-NanumBarunGothicBold.woff2") format('woff2'),
+         url("subset-NanumBarunGothicBold.woff") format('woff');
+   }

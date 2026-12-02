@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Gabia Maeumgyeol';
+    src: url("subset-GabiaMaeumgyeol.woff2") format('woff2'),
+        url("subset-GabiaMaeumgyeol.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

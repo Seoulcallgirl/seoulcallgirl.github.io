@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'InkLipquid';
+    src: url("subset-InkLipquid.woff2") format('woff2'),
+        url("subset-InkLipquid.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

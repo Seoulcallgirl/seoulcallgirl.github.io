@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'MY Yeongnamnu';
+    src: url("subset-MYYeongnamnu.woff2") format('woff2'),
+        url("subset-MYYeongnamnu.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

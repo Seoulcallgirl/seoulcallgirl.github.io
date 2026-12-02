@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Miwon';
+    src: url("subset-Miwon.woff2") format('woff2'),
+        url("subset-Miwon.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

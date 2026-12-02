@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'Noto Serif';
+    src: url("NotoSerifCJKkr-Bold-subset.woff2") format('woff2'),
+        url("NotoSerifCJKkr-Bold-subset.woff") format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Serif';
+    src: url("NotoSerifCJKkr-Regular-subset.woff2") format('woff2'),
+        url("NotoSerifCJKkr-Regular-subset.woff") format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Serif';
+    src: url("NotoSerifCJKkr-ExtraLight-subset.woff2") format('woff2'),
+        url("NotoSerifCJKkr-ExtraLight-subset.woff") format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}

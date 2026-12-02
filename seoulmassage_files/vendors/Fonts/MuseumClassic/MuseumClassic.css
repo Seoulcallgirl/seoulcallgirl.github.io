@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'Museum Classic';
+    src: url("subset-MuseumClassicLight.woff2") format('woff2'),
+        url("subset-MuseumClassicLight.woff") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Museum Classic';
+    src: url("subset-MuseumClassicMedium.woff2") format('woff2'),
+        url("subset-MuseumClassicMedium.woff") format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Museum Classic';
+    src: url("subset-MuseumClassicBold.woff2") format('woff2'),
+        url("subset-MuseumClassicBold.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}

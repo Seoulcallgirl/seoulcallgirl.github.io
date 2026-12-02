@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'NanumSquare';
+    src: url("subset-NanumSquareOTFL00.woff2") format('woff2'),
+        url("subset-NanumSquareOTFL00.woff") format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquare';
+    src: url("subset-NanumSquareOTFR00.woff2") format('woff2'),
+        url("subset-NanumSquareOTFR00.woff") format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquare';
+    src: url("subset-NanumSquareOTFB00.woff2") format('woff2'),
+        url("subset-NanumSquareOTFB00.woff") format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquare';
+    src: url("subset-NanumSquareOTFEB00.woff2") format('woff2'),
+        url("subset-NanumSquareOTFEB00.woff") format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}

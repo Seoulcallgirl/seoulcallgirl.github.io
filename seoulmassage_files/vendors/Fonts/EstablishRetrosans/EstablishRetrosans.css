@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'establish Retrosans';
+    src: url("establishRetrosans.woff2") format('woff2'),
+        url("establishRetrosans.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

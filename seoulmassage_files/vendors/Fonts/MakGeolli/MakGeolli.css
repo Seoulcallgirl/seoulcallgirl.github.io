@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Makgeolli';
+    src: url("subset-Makgeolli.woff2") format('woff2'),
+        url("subset-Makgeolli.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

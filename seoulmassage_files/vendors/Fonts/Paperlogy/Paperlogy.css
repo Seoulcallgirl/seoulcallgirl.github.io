@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-1Thin.woff2") format('woff2'),
+        url("Paperlogy-1Thin.woff") format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-2ExtraLight.woff2") format('woff2'),
+        url("Paperlogy-2ExtraLight.woff") format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-3Light.woff2") format('woff2'),
+        url("Paperlogy-3Light.woff") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-4Regular.woff2") format('woff2'),
+        url("Paperlogy-4Regular.woff") format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-5Medium.woff2") format('woff2'),
+        url("Paperlogy-5Medium.woff") format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-6SemiBold.woff2") format('woff2'),
+        url("Paperlogy-6SemiBold.woff") format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-7Bold.woff2") format('woff2'),
+        url("Paperlogy-7Bold.woff") format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-8ExtraBold.woff2") format('woff2'),
+        url("Paperlogy-8ExtraBold.woff") format('woff');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url("Paperlogy-9Black.woff2") format('woff2'),
+        url("Paperlogy-9Black.woff") format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}

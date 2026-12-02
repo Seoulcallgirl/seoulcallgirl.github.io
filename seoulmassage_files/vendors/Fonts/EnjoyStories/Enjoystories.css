@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'tvN Enjoystories';
+    src: url("subset-tvNEnjoystoriesL.woff2") format('woff2'),
+        url("subset-tvNEnjoystoriesL.woff") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'tvN Enjoystories';
+    src: url("subset-tvNEnjoystoriesM.woff2") format('woff2'),
+        url("subset-tvNEnjoystoriesM.woff") format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'tvN Enjoystories';
+    src: url("subset-tvNEnjoystoriesB.woff2") format('woff2'),
+        url("subset-tvNEnjoystoriesB.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}

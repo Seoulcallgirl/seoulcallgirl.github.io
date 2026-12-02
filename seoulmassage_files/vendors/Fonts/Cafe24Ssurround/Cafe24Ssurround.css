@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Cafe24Ssurround';
+    src: url("subset-Cafe24Ssurround.woff2") format('woff2'),
+        url("subset-Cafe24Ssurround.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}

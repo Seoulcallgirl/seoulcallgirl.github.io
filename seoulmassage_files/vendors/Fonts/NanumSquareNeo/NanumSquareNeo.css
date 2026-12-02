@@ -1,0 +1,108 @@
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-aLt.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-aLt.woff") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-aLt.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-aLt.woff") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-bRg.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-bRg.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-bRg.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-bRg.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-cBd.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-cBd.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-cBd.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-cBd.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-dEb.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-dEb.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-dEb.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-dEb.woff") format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-eHv.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-eHv.woff") format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo';
+    src: url("subset-NanumSquareNeoTTF-eHv.woff2") format('woff2'),
+        url("subset-NanumSquareNeoTTF-eHv.woff") format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo variable';
+    src: url("subset-NanumSquareNeo-Variable.woff2") format('woff2'),
+        url("subset-NanumSquareNeo-Variable.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NanumSquareNeo variable';
+    src: url("subset-NanumSquareNeo-Variable.woff2") format('woff2'),
+        url("subset-NanumSquareNeo-Variable.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

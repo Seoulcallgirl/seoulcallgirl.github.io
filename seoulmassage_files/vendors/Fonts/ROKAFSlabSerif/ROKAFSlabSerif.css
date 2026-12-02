@@ -1,0 +1,17 @@
+@font-face {
+    font-family: 'ROKAF Slab Serif';
+    src: url("subset-ROKAFSlabSerifBold.woff2") format('woff2'),
+        url("subset-ROKAFSlabSerifBold.woff") format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ROKAF Slab Serif';
+    src: url("subset-ROKAFSlabSerifMedium.woff2") format('woff2'),
+        url("subset-ROKAFSlabSerifMedium.woff") format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}

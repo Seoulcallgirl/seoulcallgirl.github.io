@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'KCCEunyoung';
+    src: url("subset-KCC-eunyoung-Regular00.woff2") format('woff2'),
+        url("subset-KCC-eunyoung-Regular00.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

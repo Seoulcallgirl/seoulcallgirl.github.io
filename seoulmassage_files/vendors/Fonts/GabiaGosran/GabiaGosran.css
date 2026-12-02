@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Gabia Gosran';
+    src: url("subset-GabiaGosran-Regular.woff2") format('woff2'),
+        url("subset-GabiaGosran-Regular.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

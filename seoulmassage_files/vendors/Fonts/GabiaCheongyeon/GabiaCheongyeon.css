@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Gabia Cheongyeon';
+    src: url("subset-GabiaCheongyeon.woff2") format('woff2'),
+        url("subset-GabiaCheongyeon.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
